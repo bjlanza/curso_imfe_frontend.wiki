@@ -96,6 +96,12 @@
 - https://academy.hubspot.com/
 - https://learn.microsoft.com/es-es/users/cloudskillschallenge/collections/zkgzhgdd5613?WT.mc_id=cloudskillschallenge_9fdc6c5c-ea5e-46e4-97d6-2cbfa3603a73
 
+## Becas
+
+- https://formacioncisco.umh.es/ccna-on-the-rocks/
+- https://www.becas-santander.com/es/index.html
+- https://parix.es/category/cursos/
+
 ## Humor
 
 - https://www.instagram.com/reel/CtJ6ml9oUPs/
